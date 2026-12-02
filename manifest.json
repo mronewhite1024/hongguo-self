@@ -1,0 +1,93 @@
+{
+  "id": "hongguo-self",
+  "name": "红果",
+  "version": "1.0.15",
+  "description": "短剧 · 漫剧 · AI 剧 · 听书 · 多维筛选 · 原生榜单",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "hosts": [
+    "hongguoduanju.com",
+    "www.hongguoduanju.com",
+    "api5-normal-sinfonlineb.fqnovel.com",
+    "api5-normal-sinfonlinea.fqnovel.com",
+    "log.snssdk.com",
+    "vas-lf-x.snssdk.com",
+    "api5-normal-sinfonlinec.fqnovel.com"
+  ],
+  "capabilities": [
+    "search",
+    "suggestions",
+    "recommendations",
+    "danmaku",
+    "devices",
+    "rankings",
+    "seasons",
+    "cover",
+    "metadata",
+    "catalogState"
+  ],
+  "aliases": [
+    "hongguoduanju.com",
+    "www.hongguoduanju.com"
+  ],
+  "baseUrl": "https://hongguoduanju.com",
+  "continuousFeed": true,
+  "rankings": [
+    {
+      "id": "hongguo-native-all-subscribe",
+      "name": "预约榜",
+      "description": "红果 App 原生全部预约榜，支持真实分页。"
+    },
+    {
+      "id": "hongguo-native-all-hot",
+      "name": "热播榜",
+      "description": "红果 App 原生全部热播榜，支持真实分页。"
+    },
+    {
+      "id": "hongguo-native-all-zhenguo",
+      "name": "臻果榜",
+      "description": "红果 App 原生全部臻果榜，支持真实分页。"
+    },
+    {
+      "id": "hongguo-native-all-new",
+      "name": "新剧榜",
+      "description": "红果 App 原生全部新剧榜，支持真实分页。"
+    },
+    {
+      "id": "hongguo-native-all-must_watch",
+      "name": "必看榜",
+      "description": "红果 App 原生全部必看榜，支持真实分页。"
+    },
+    {
+      "id": "hongguo-native-all-followed",
+      "name": "收藏榜",
+      "description": "红果 App 原生全部收藏榜，支持真实分页。"
+    },
+    {
+      "id": "hongguo-native-all-hot_search",
+      "name": "热搜榜",
+      "description": "红果 App 原生全部热搜榜，支持真实分页。"
+    },
+    {
+      "id": "hongguo-hot",
+      "name": "总热播榜",
+      "description": "红果观看、互动等综合热度；每日更新。"
+    },
+    {
+      "id": "hongguo-real",
+      "name": "真人剧榜",
+      "description": "红果真人剧热播榜；每日更新。"
+    },
+    {
+      "id": "hongguo-comic",
+      "name": "漫剧榜",
+      "description": "红果漫剧热播榜；每日更新。"
+    },
+    {
+      "id": "hongguo-ai",
+      "name": "AI剧榜",
+      "description": "红果 AI 剧热播榜；每日更新。"
+    }
+  ]
+}
